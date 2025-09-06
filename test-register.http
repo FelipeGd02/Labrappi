@@ -1,0 +1,36 @@
+### Test Registration for App1 (Consumidor)
+POST http://localhost:5050/api/register
+Content-Type: application/json
+
+{
+  "email": "test_consumidor@example.com",
+  "password": "password123",
+  "name": "Test Consumidor",
+  "role": "consumidor",
+  "address": "Calle 123 #45-67",
+  "phone": "3001234567"
+}
+
+### Test Registration for App2 (Administrador)
+POST http://localhost:5050/api/register
+Content-Type: application/json
+
+{
+  "email": "test_admin@example.com",
+  "password": "password123",
+  "name": "Test Administrador",
+  "role": "administrador"
+}
+
+### Test Registration for App3 (Repartidor)
+POST http://localhost:5050/api/register
+Content-Type: application/json
+
+{
+  "email": "test_repartidor@example.com",
+  "password": "password123",
+  "name": "Test Repartidor",
+  "role": "repartidor",
+  "vehicle": "Moto Honda",
+  "license": "ABC123456"
+}

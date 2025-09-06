@@ -1,0 +1,588 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "email": "consumidor@test.com",
+      "password": "123456",
+      "name": "Juan Pérez",
+      "role": "consumidor",
+      "address": "Calle 123 #45-67",
+      "phone": "3001234567"
+    },
+    {
+      "id": 2,
+      "email": "admin@test.com",
+      "password": "123456",
+      "name": "María García",
+      "role": "administrador",
+      "storeId": 1
+    },
+    {
+      "id": 3,
+      "email": "repartidor@test.com",
+      "password": "123456",
+      "name": "Carlos López",
+      "role": "repartidor",
+      "vehicle": "Moto",
+      "license": "ABC123"
+    },
+    {
+      "id": 4,
+      "email": "1234@gmail.com",
+      "password": "1234567",
+      "name": "felipe",
+      "role": "consumidor",
+      "address": "calle4",
+      "phone": "3136184547"
+    },
+    {
+      "id": 5,
+      "email": "juan@gmail.com",
+      "password": "98765",
+      "name": "juan",
+      "role": "repartidor",
+      "vehicle": "moto",
+      "license": "si"
+    },
+    {
+      "id": 6,
+      "email": "david@gmail.com",
+      "password": "678954",
+      "name": "david",
+      "role": "repartidor",
+      "vehicle": "moto",
+      "license": "si"
+    },
+    {
+      "id": 7,
+      "email": "test_repartidor_app3@example.com",
+      "password": "password123",
+      "name": "Test Repartidor App3",
+      "role": "repartidor",
+      "vehicle": "Moto Honda",
+      "license": "ABC123456"
+    },
+    {
+      "id": 8,
+      "email": "david3@gmail.com",
+      "password": "hola12345",
+      "name": "david",
+      "role": "repartidor",
+      "vehicle": "Moto",
+      "license": "ABC123"
+    },
+    {
+      "id": 9,
+      "email": "esteban@gmil.com",
+      "password": "dios123",
+      "name": "esteban",
+      "role": "consumidor",
+      "address": "calle6",
+      "phone": "12345678990"
+    },
+    {
+      "id": 10,
+      "email": "corral@gmail.com",
+      "password": "corral123",
+      "name": "Corral",
+      "role": "administrador"
+    },
+    {
+      "id": 11,
+      "email": "santi@gmail.com",
+      "password": "santi9080",
+      "name": "santi",
+      "role": "consumidor",
+      "address": "calle60",
+      "phone": "648299339"
+    },
+    {
+      "id": 12,
+      "email": "pizza@gmail.com",
+      "password": "pizza4050",
+      "name": "pizza",
+      "role": "administrador"
+    },
+    {
+      "id": 13,
+      "email": "bristo@gmial.com",
+      "password": "bristohola12",
+      "name": "bristo",
+      "role": "administrador"
+    },
+    {
+      "id": 14,
+      "email": "kevin@gmail.com",
+      "password": "kevinhola12",
+      "name": "kevin",
+      "role": "consumidor",
+      "address": "cali",
+      "phone": "8328238238"
+    },
+    {
+      "id": 15,
+      "email": "pan@gmail.com",
+      "password": "pan123456",
+      "name": "pan",
+      "role": "administrador"
+    },
+    {
+      "id": 16,
+      "email": "perro1234@gmail.com",
+      "password": "perro123456",
+      "name": "perro",
+      "role": "administrador"
+    },
+    {
+      "id": 17,
+      "email": "joan@gmail.com",
+      "password": "billete1234",
+      "name": "joan",
+      "role": "repartidor",
+      "vehicle": "Moto",
+      "license": "ABC345"
+    },
+    {
+      "id": 18,
+      "email": "edwar@gmail.com",
+      "password": "hola9080",
+      "name": "Edwar",
+      "role": "consumidor",
+      "address": "Calle 6 con 69",
+      "phone": "12345678"
+    },
+    {
+      "id": 19,
+      "email": "samuel@gmail.com",
+      "password": "samuelhola123",
+      "name": "Samuel",
+      "role": "repartidor",
+      "vehicle": "Carro",
+      "license": "HTP908"
+    },
+    {
+      "id": 20,
+      "email": "pizza2@gmail.com",
+      "password": "pizza9080",
+      "name": "PizzaMania",
+      "role": "administrador"
+    }
+  ],
+  "stores": [
+    {
+      "id": 1,
+      "name": "Restaurante El Buen Saboooor",
+      "description": "Comida tradicional colombiana",
+      "address": "Carrera 15 #85-325",
+      "phone": "6012345678",
+      "isOpen": true,
+      "adminId": 2,
+      "rating": 4.5,
+      "deliveryTime": "30-45 min",
+      "deliveryFee": 3000
+    },
+    {
+      "id": 2,
+      "name": "Pizza Corner",
+      "description": "Las mejores pizzas de la ciudad",
+      "address": "Calle 80 #12-45",
+      "phone": "6018765432",
+      "isOpen": true,
+      "adminId": 2,
+      "rating": 4.2,
+      "deliveryTime": "25-35 min",
+      "deliveryFee": 2500
+    },
+    {
+      "id": 3,
+      "name": "perros",
+      "description": "perros calientes",
+      "address": "clle5",
+      "phone": "32898238932",
+      "isOpen": true,
+      "adminId": 16,
+      "rating": 0,
+      "deliveryTime": "30 min",
+      "deliveryFee": 3000
+    },
+    {
+      "id": 4,
+      "name": "PizzaMania",
+      "description": "Pizzas pa el profe",
+      "address": "calle octava",
+      "phone": "1332424242",
+      "isOpen": true,
+      "adminId": 20,
+      "rating": 0,
+      "deliveryTime": "30",
+      "deliveryFee": 57
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Bandeja Paisa",
+      "description": "Arroz, frijoles, carne, chicharrón, huevo, aguacate y plátano",
+      "price": 25000,
+      "image": "https://via.placeholder.com/300x200",
+      "storeId": 1,
+      "category": "Platos principales",
+      "isAvailable": false
+    },
+    {
+      "id": 2,
+      "name": "Ajiaco",
+      "description": "Sopa tradicional con pollo, papa criolla y guascas",
+      "price": 18000,
+      "image": "https://via.placeholder.com/300x200",
+      "storeId": 1,
+      "category": "Sopas",
+      "isAvailable": false
+    },
+    {
+      "id": 3,
+      "name": "Pizza Margherita",
+      "description": "Salsa de tomate, mozzarella y albahaca fresca",
+      "price": 22000,
+      "image": "https://via.placeholder.com/300x200",
+      "storeId": 2,
+      "category": "Pizzas",
+      "isAvailable": true
+    },
+    {
+      "id": 4,
+      "name": "Pizza Pepperoni",
+      "description": "Salsa de tomate, mozzarella y pepperoni",
+      "price": 25000,
+      "image": "https://via.placeholder.com/300x200",
+      "storeId": 2,
+      "category": "Pizzas",
+      "isAvailable": true
+    },
+    {
+      "id": 5,
+      "name": "Sancocho de Gallina",
+      "description": "Rico sancocho pa",
+      "price": 1400,
+      "category": "sopa",
+      "image": "https://mojo.generalmills.com/api/public/content/geavWbc7i0eptb2tGb-CyA_gmi_hi_res_jpeg.jpeg?v=5f30c0a4&t=16e3ce250f244648bef28c5949fb99ff",
+      "storeId": 1,
+      "isAvailable": false
+    },
+    {
+      "id": 6,
+      "name": "pizza",
+      "description": "1232",
+      "price": 2100,
+      "category": "13",
+      "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/M6HASPARCZHYNN4XTUYT7H6PTE.jpg&w=800&h=600",
+      "storeId": 1,
+      "isAvailable": false
+    },
+    {
+      "id": 7,
+      "name": "perros",
+      "description": "perro",
+      "price": 1000,
+      "category": "1",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_TprlBHRFRPkht4fyGytyy7a4jWpkibgPbQ&s",
+      "storeId": 3,
+      "isAvailable": true
+    },
+    {
+      "id": 8,
+      "name": "Pizza pepperoni",
+      "description": "pizza :)",
+      "price": 2100,
+      "category": "pizza",
+      "image": "https://images.rappi.com/restaurants_background/littelcaesars-1657667559309-1657670614677-1668192300992.jpg",
+      "storeId": 4,
+      "isAvailable": true
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "userId": 1,
+      "storeId": 1,
+      "deliveryId": 3,
+      "status": "entregado",
+      "total": 25000,
+      "deliveryAddress": "Calle 123 #45-67",
+      "paymentMethod": "efectivo",
+      "items": [
+        {
+          "productId": 1,
+          "name": "Bandeja Paisa",
+          "price": 25000,
+          "quantity": 1
+        }
+      ],
+      "createdAt": "2024-01-15T10:30:00Z",
+      "deliveryFee": 3000
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "status": "en_camino",
+      "createdAt": "2025-09-04T22:16:17.561Z",
+      "deliveryId": 8,
+      "storeId": 1,
+      "items": [
+        {
+          "productId": 2,
+          "name": "Ajiaco",
+          "price": 18000,
+          "quantity": 3
+        }
+      ],
+      "total": 57000,
+      "deliveryAddress": "calle 3",
+      "paymentMethod": "efectivo",
+      "deliveryFee": 3000
+    },
+    {
+      "id": 3,
+      "userId": 4,
+      "status": "entregado",
+      "createdAt": "2025-09-05T14:23:31.783Z",
+      "deliveryId": 5,
+      "storeId": 1,
+      "items": [
+        {
+          "productId": 5,
+          "name": "Sancocho de Gallina",
+          "price": 1400,
+          "quantity": 1
+        }
+      ],
+      "total": 4400,
+      "deliveryAddress": "calle4",
+      "paymentMethod": "efectivo",
+      "deliveryFee": 3000
+    },
+    {
+      "id": 4,
+      "userId": 16,
+      "status": "entregado",
+      "createdAt": "2025-09-05T22:32:26.416Z",
+      "deliveryId": 17,
+      "storeId": 3,
+      "items": [
+        {
+          "productId": 7,
+          "name": "perros",
+          "price": 1000,
+          "quantity": 1
+        }
+      ],
+      "total": 4000,
+      "deliveryAddress": "klas",
+      "paymentMethod": "tarjeta",
+      "deliveryFee": 3000
+    },
+    {
+      "id": 5,
+      "userId": 17,
+      "status": "entregado",
+      "createdAt": "2025-09-06T03:01:10.773Z",
+      "deliveryId": 17,
+      "storeId": 3,
+      "items": [
+        {
+          "productId": 7,
+          "name": "perros",
+          "price": 1000,
+          "quantity": 2
+        }
+      ],
+      "total": 5000,
+      "deliveryAddress": "dadsa",
+      "paymentMethod": "efectivo",
+      "deliveryFee": 3000
+    },
+    {
+      "id": 6,
+      "userId": 18,
+      "status": "entregado",
+      "createdAt": "2025-09-06T03:38:59.047Z",
+      "deliveryId": 19,
+      "storeId": 3,
+      "items": [
+        {
+          "productId": 3,
+          "name": "Pizza Margherita",
+          "price": 22000,
+          "quantity": 2
+        },
+        {
+          "productId": 7,
+          "name": "perros",
+          "price": 1000,
+          "quantity": 2
+        }
+      ],
+      "total": 49000,
+      "deliveryAddress": "calle 5 con 69",
+      "paymentMethod": "efectivo",
+      "deliveryFee": 3000
+    },
+    {
+      "id": 7,
+      "userId": 18,
+      "status": "entregado",
+      "createdAt": "2025-09-06T03:42:15.164Z",
+      "deliveryId": 19,
+      "storeId": 4,
+      "items": [
+        {
+          "productId": 8,
+          "name": "Pizza pepperoni",
+          "price": 2100,
+          "quantity": 1
+        }
+      ],
+      "total": 2157,
+      "deliveryAddress": "calle 10",
+      "paymentMethod": "nequi",
+      "deliveryFee": 57
+    }
+  ],
+  "sessions": [
+    {
+      "token": "xyz7monsxbqmf69o53w",
+      "userId": 2,
+      "user": {
+        "id": 2,
+        "email": "admin@test.com",
+        "password": "123456",
+        "name": "María García",
+        "role": "administrador",
+        "storeId": 1
+      },
+      "createdAt": "2025-09-05T03:19:45.116Z"
+    },
+    {
+      "token": "49rgwudlotcmf69ow15",
+      "userId": 1,
+      "user": {
+        "id": 1,
+        "email": "consumidor@test.com",
+        "password": "123456",
+        "name": "Juan Pérez",
+        "role": "consumidor",
+        "address": "Calle 123 #45-67",
+        "phone": "3001234567"
+      },
+      "createdAt": "2025-09-05T03:20:20.009Z"
+    },
+    {
+      "token": "o3m59d7ejxmf6yci23",
+      "userId": 6,
+      "user": {
+        "id": 6,
+        "email": "david@gmail.com",
+        "password": "678954",
+        "name": "david",
+        "role": "repartidor",
+        "vehicle": "moto",
+        "license": "si"
+      },
+      "createdAt": "2025-09-05T14:50:32.427Z"
+    },
+    {
+      "token": "dy9dzyi06i9mf6zd9cz",
+      "userId": 7,
+      "user": {
+        "id": 7,
+        "email": "test_repartidor_app3@example.com",
+        "password": "password123",
+        "name": "Test Repartidor App3",
+        "role": "repartidor",
+        "vehicle": "Moto Honda",
+        "license": "ABC123456"
+      },
+      "createdAt": "2025-09-05T15:19:07.427Z"
+    },
+    {
+      "token": "xuh51jtbccmf6zhmft",
+      "userId": 9,
+      "user": {
+        "id": 9,
+        "email": "esteban@gmil.com",
+        "password": "dios123",
+        "name": "esteban",
+        "role": "consumidor",
+        "address": "calle6",
+        "phone": "12345678990"
+      },
+      "createdAt": "2025-09-05T15:22:31.001Z"
+    },
+    {
+      "token": "1rhjcaminqvmf796eio",
+      "userId": 10,
+      "user": {
+        "id": 10,
+        "email": "corral@gmail.com",
+        "password": "corral123",
+        "name": "Corral",
+        "role": "administrador"
+      },
+      "createdAt": "2025-09-05T19:53:43.680Z"
+    },
+    {
+      "token": "owo3ivazstmf79gn6c",
+      "userId": 11,
+      "user": {
+        "id": 11,
+        "email": "santi@gmail.com",
+        "password": "santi9080",
+        "name": "santi",
+        "role": "consumidor",
+        "address": "calle60",
+        "phone": "648299339"
+      },
+      "createdAt": "2025-09-05T20:01:41.460Z"
+    },
+    {
+      "token": "f4h0jev5x7kmf7anojm",
+      "userId": 14,
+      "user": {
+        "id": 14,
+        "email": "kevin@gmail.com",
+        "password": "kevinhola12",
+        "name": "kevin",
+        "role": "consumidor",
+        "address": "cali",
+        "phone": "8328238238"
+      },
+      "createdAt": "2025-09-05T20:35:09.442Z"
+    },
+    {
+      "token": "2qoai690tjymf7cbppz",
+      "userId": 3,
+      "user": {
+        "id": 3,
+        "email": "repartidor@test.com",
+        "password": "123456",
+        "name": "Carlos López",
+        "role": "repartidor",
+        "vehicle": "Moto",
+        "license": "ABC123"
+      },
+      "createdAt": "2025-09-05T21:21:50.327Z"
+    },
+    {
+      "token": "gwltfhp9m9nmf7e9ef8",
+      "userId": 16,
+      "user": {
+        "id": 16,
+        "email": "perro1234@gmail.com",
+        "password": "perro123456",
+        "name": "perro",
+        "role": "administrador"
+      },
+      "createdAt": "2025-09-05T22:16:01.604Z"
+    }
+  ]
+}
